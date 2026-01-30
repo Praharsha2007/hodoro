@@ -17,7 +17,10 @@ with app.app_context():
                 tags=(row.get("Accident_Classification") or "").strip(),
                 vehicles=(row.get("Noofvehicle_involved") or "").strip(),
                 longitude=(row.get("Longitude") or "").strip(),
-                latitude=(row.get("Latitude") or "").strip()
+                latitude=(row.get("Latitude") or "").strip(),
+                severity=(row.get("Severity") or "").strip(),
+                road=(row.get("Accident_Road") or "").strip() 
+
             )
             batch.append(issue)
 
